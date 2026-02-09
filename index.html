@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facundo J. Martinez - Portfolio</title>
+    <meta name="description"
+        content="Portfolio de Facundo J. Martinez - Desarrollador .NET & React.js, AI Agent Developer">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <div class="container">
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-content">
+                <div class="profile-section">
+                    <div class="profile-image-wrapper">
+                        <img src="images/1735833587794.jpg" alt="Facundo Martinez" class="profile-image"
+                            id="profileImage">
+                    </div>
+                    <h1 class="profile-name">Facundo J. Martinez</h1>
+                    <p class="profile-title">AI Agent Developer & Full-Stack Developer</p>
+
+                    <div class="social-links">
+                        <a href="https://github.com/facumartinez04" target="_blank" class="social-link"
+                            aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/facundo-martinez/" target="_blank" class="social-link"
+                            aria-label="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="mailto:facumarti06@gmail.com" class="social-link" aria-label="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <nav class="navigation">
+                    <a href="#about" class="nav-link active" data-section="about">
+                        <i class="fas fa-user"></i>
+                        <span>Sobre Mí</span>
+                    </a>
+                    <a href="#experience" class="nav-link" data-section="experience">
+                        <i class="fas fa-briefcase"></i>
+                        <span>Experiencia</span>
+                    </a>
+                    <a href="#education" class="nav-link" data-section="education">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>Educación</span>
+                    </a>
+                    <a href="#skills" class="nav-link" data-section="skills">
+                        <i class="fas fa-code"></i>
+                        <span>Habilidades</span>
+                    </a>
+                    <a href="#projects" class="nav-link" data-section="projects">
+                        <i class="fas fa-folder-open"></i>
+                        <span>Proyectos</span>
+                    </a>
+                    <a href="#contact" class="nav-link" data-section="contact">
+                        <i class="fas fa-envelope"></i>
+                        <span>Contacto</span>
+                    </a>
+                </nav>
+
+                <div class="sidebar-footer">
+                    <p>&copy; 2026 Facundo Martinez</p>
+                </div>
+            </div>
+        </aside>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <main class="main-content">
+            <section id="about" class="section active">
+                <div class="section-content">
+                    <div class="section-header">
+                        <h2 class="section-title">./sobre-mi</h2>
+                        <div class="title-line"></div>
+                    </div>
+
+                    <div class="about-grid">
+                        <div class="about-text">
+                            <p class="lead-text">Analista de Sistemas y Desarrollador Full-Stack con experiencia en el
+                                desarrollo de APIs REST seguras en .NET y aplicaciones frontend en React.</p>
+                            <p>Especializado en arquitectura en capas, autenticación JWT, control de roles y permisos, y
+                                buenas prácticas de desarrollo. Actualmente enfocado en el diseño de agentes
+                                inteligentes y soluciones conversacionales orientadas a mejorar la eficiencia operativa
+                                y la experiencia del usuario.</p>
+                        </div>
+
+                        <div class="info-cards">
+                            <div class="info-card">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <h3>Ubicación</h3>
+                                    <p>Boulogne, San Isidro<br>Buenos Aires</p>
+                                </div>
+                            </div>
+                            <div class="info-card">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <h3>Email</h3>
+                                    <p>facumarti06@gmail.com</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="experience" class="section">
+                <div class="section-content">
+                    <div class="section-header">
+                        <h2 class="section-title">./experiencia-laboral</h2>
+                        <div class="title-line"></div>
+                    </div>
+
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <div class="timeline-header">
+                                    <h3>AI Agent Developer</h3>
+                                    <span class="timeline-date">Septiembre 2025 - Presente</span>
+                                </div>
+                                <h4 class="company">Botmaker</h4>
+                                <ul class="timeline-list">
+                                    <li>Diseño y desarrollo de agentes conversacionales basados en IA.</li>
+                                    <li>Implementación de flujos conversacionales complejos orientados a negocio.</li>
+                                    <li>Optimización de la experiencia del usuario mediante automatización inteligente.
+                                    </li>
+                                    <li>Testing, ajuste y control de calidad de respuestas y lógica conversacional.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <div class="timeline-header">
+                                    <h3>Personal administrativo</h3>
+                                    <span class="timeline-date">Septiembre 2023 - Agosto 2025</span>
+                                </div>
+                                <h4 class="company">Galeno SA</h4>
+                                <ul class="timeline-list">
+                                    <li>Manejo y validación de información en sistemas internos de gestión.</li>
+                                    <li>Optimización de procesos administrativos y control de datos.</li>
+                                    <li>Trabajo coordinado con distintas áreas operativas.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="education" class="section">
+                <div class="section-content">
+                    <div class="section-header">
+                        <h2 class="section-title">./educacion</h2>
+                        <div class="title-line"></div>
+                    </div>
+
+                    <div class="education-grid">
+                        <div class="education-card">
+                            <div class="education-icon">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <div class="education-content">
+                                <h3>Ingeniería en Sistemas</h3>
+                                <h4>Universidad Abierta Interamericana (UAI)</h4>
+                                <p class="education-status">En curso</p>
+                                <p class="education-date">2025 - 2027</p>
+                            </div>
+                        </div>
+
+                        <div class="education-card">
+                            <div class="education-icon">
+                                <i class="fas fa-certificate"></i>
+                            </div>
+                            <div class="education-content">
+                                <h3>Analista en Sistemas</h3>
+                                <h4>Universidad Abierta Interamericana (UAI)</h4>
+                                <p class="education-status completed">Recibido</p>
+                                <p class="education-date">2022 - 2025</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="skills" class="section">
+                <div class="section-content">
+                    <div class="section-header">
+                        <h2 class="section-title">./habilidades-y-competencias</h2>
+                        <div class="title-line"></div>
+                    </div>
+
+                    <div class="skills-grid">
+                        <div class="skill-category">
+                            <h3><i class="fas fa-code"></i> Lenguajes</h3>
+                            <div class="skill-tags">
+                                <span class="skill-tag">C#</span>
+                                <span class="skill-tag">JavaScript</span>
+                                <span class="skill-tag">TypeScript</span>
+                                <span class="skill-tag">SQL</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-category">
+                            <h3><i class="fas fa-layer-group"></i> Frameworks</h3>
+                            <div class="skill-tags">
+                                <span class="skill-tag">.NET Core</span>
+                                <span class="skill-tag">.NET Framework</span>
+                                <span class="skill-tag">ReactJS</span>
+                                <span class="skill-tag">Blazor</span>
+                                <span class="skill-tag">NodeJS</span>
+                                <span class="skill-tag">Express.js</span>
+                                <span class="skill-tag">Astro</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-category">
+                            <h3><i class="fas fa-database"></i> Bases de Datos</h3>
+                            <div class="skill-tags">
+                                <span class="skill-tag">SQL Server</span>
+                                <span class="skill-tag">MySQL</span>
+                                <span class="skill-tag">MariaDB</span>
+                                <span class="skill-tag">PostgreSQL</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-category">
+                            <h3><i class="fas fa-tools"></i> Herramientas</h3>
+                            <div class="skill-tags">
+                                <span class="skill-tag">Git</span>
+                                <span class="skill-tag">GitHub</span>
+                                <span class="skill-tag">Visual Studio</span>
+                                <span class="skill-tag">VS Code</span>
+                                <span class="skill-tag">Postman</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-category">
+                            <h3><i class="fas fa-project-diagram"></i> Metodologías</h3>
+                            <div class="skill-tags">
+                                <span class="skill-tag">Scrum</span>
+                                <span class="skill-tag">Kanban</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="projects" class="section">
+                <div class="section-content">
+                    <div class="section-header">
+                        <h2 class="section-title">./proyectos-relevantes</h2>
+                        <div class="title-line"></div>
+                    </div>
+
+                    <div class="projects-grid">
+                        <div class="project-card">
+                            <div class="project-header">
+                                <h3>SmartCarta - Sistema de Gestión de Cartas Digitales</h3>
+                                <div class="project-tags">
+                                    <span class="tag">Astro</span>
+                                    <span class="tag">TypeScript</span>
+                                    <span class="tag">Express.js</span>
+                                    <span class="tag">PostgreSQL</span>
+                                </div>
+                            </div>
+                            <p>Plataforma completa para la gestión de cartas digitales interactivas. Desarrollada con
+                                Astro y TypeScript en el frontend, implementando un backend robusto con Express.js y
+                                base de datos PostgreSQL para el manejo eficiente de datos y autenticación de usuarios.
+                            </p>
+                            <a href="http://smartcarta.click/" target="_blank" class="project-link">
+                                <i class="fas fa-external-link-alt"></i> Ver proyecto
+                            </a>
+                        </div>
+
+                        <div class="project-card">
+                            <div class="project-header">
+                                <h3>Multikick - Plataforma de Streaming Múltiple</h3>
+                                <div class="project-tags">
+                                    <span class="tag">Astro</span>
+                                    <span class="tag">TypeScript</span>
+                                    <span class="tag">Express.js</span>
+                                    <span class="tag">PostgreSQL</span>
+                                </div>
+                            </div>
+                            <p>Aplicación web para gestión de múltiples streams simultáneos. Construida con tecnología
+                                moderna utilizando Astro y TypeScript, con un backend en Express.js y PostgreSQL para el
+                                almacenamiento y sincronización de datos en tiempo real.</p>
+                            <a href="https://multikick.lat/" target="_blank" class="project-link">
+                                <i class="fas fa-external-link-alt"></i> Ver proyecto
+                            </a>
+                        </div>
+
+                        <div class="project-card">
+                            <div class="project-header">
+                                <h3>API Restful (C# .Net Core EF)</h3>
+                                <div class="project-tags">
+                                    <span class="tag">C#</span>
+                                    <span class="tag">.NET Core</span>
+                                    <span class="tag">EF</span>
+                                </div>
+                            </div>
+                            <p>Este proyecto corresponde a un sistema de gestión de repuestos, donde apliqué una
+                                arquitectura en capas utilizando el patrón Repository. Se implementó el uso de
+                                AutoMapper junto con DTOs para una mejor organización y transferencia de datos. Además,
+                                incorporé seguridad mediante JWT, Token y Refresh Token, y un sistema de autenticación y
+                                autorización con usuarios, roles y permisos.</p>
+                        </div>
+
+                        <div class="project-card">
+                            <div class="project-header">
+                                <h3>Front End (React JS)</h3>
+                                <div class="project-tags">
+                                    <span class="tag">React</span>
+                                    <span class="tag">JavaScript</span>
+                                    <span class="tag">Bootstrap</span>
+                                </div>
+                            </div>
+                            <p>Esta parte corresponde a la interfaz visual del sistema de gestión de repuestos. Se
+                                desarrolló utilizando React JS, organizando el proyecto con AuthContext, Pages y
+                                Components. Se aplicó Bootstrap para el diseño visual y se integró Alertify para mostrar
+                                notificaciones y alertas de forma interactiva.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="contact" class="section">
+                <div class="section-content">
+                    <div class="section-header">
+                        <h2 class="section-title">./contacto</h2>
+                        <div class="title-line"></div>
+                    </div>
+
+                    <div class="contact-content">
+                        <div class="contact-text">
+                            <p class="lead-text">¿Interesado en trabajar juntos o tienes alguna consulta?</p>
+                            <p>No dudes en contactarme. Estoy disponible para discutir proyectos, oportunidades
+                                laborales o simplemente para charlar sobre tecnología.</p>
+                        </div>
+
+                        <div class="contact-methods">
+                            <a href="mailto:facumarti06@gmail.com" class="contact-card">
+                                <i class="fas fa-envelope"></i>
+                                <h3>Email</h3>
+                                <p>facumarti06@gmail.com</p>
+                            </a>
+
+                            <a href="https://www.linkedin.com/in/facundo-martinez/" target="_blank"
+                                class="contact-card">
+                                <i class="fab fa-linkedin"></i>
+                                <h3>LinkedIn</h3>
+                                <p>/in/facundo-martinez</p>
+                            </a>
+
+                            <a href="https://github.com/facumartinez04" target="_blank" class="contact-card">
+                                <i class="fab fa-github"></i>
+                                <h3>GitHub</h3>
+                                <p>@facumartinez04</p>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
